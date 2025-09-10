@@ -1,0 +1,13 @@
+[project]
+name = "olms-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=5.2.6",
+    "django-allauth>=65.11.2",
+    "django-htmx>=1.24.0",
+    "django-tailwind>=4.2.0",
+    "pillow>=11.3.0",
+]
